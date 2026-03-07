@@ -44,4 +44,3 @@ java -cp out Main
 - The panel default size is 800×600.
 - Chaikin smoothing iterations are implemented in `chaikin/Chaikin.java`.
 
-If you want, I can also add a build script, package this as a runnable JAR, or commit the README for you.
