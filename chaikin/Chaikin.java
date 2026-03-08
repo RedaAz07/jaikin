@@ -6,6 +6,13 @@ import java.util.List;
 
 public class Chaikin {
     public static List<Point> smooth(List<Point> pts) {
+        if (pts == null || pts.isEmpty()) {
+            return new ArrayList<>();
+        }
+        if (pts.size() == 1) {
+            return new ArrayList<>(pts);
+        }
+
         List<Point> newPoints = new ArrayList<>();
         newPoints.add(pts.get(0));
         for (int i = 0; i < pts.size() - 1; i++) {
